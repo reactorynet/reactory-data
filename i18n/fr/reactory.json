@@ -66,6 +66,8 @@
   "reactory.menu.ai-admin-usage": "Tableaux de Bord d'Utilisation",
   "reactory.menu.my-ai-usage": "Mon Utilisation de l'IA",
   "reactory.menu.my-ai-budget": "Mon Budget IA",
+  "reactory.menu.reactor-chrome-bridge": "Pont de navigateur Chrome",
+  "reactory.menu.reactor-chrome-bridge-session": "Session Chrome",
   "reactory.menu.my-schedule": "Emploi du Temps",
   "reactory.menu.my-courses": "Mes Cours",
   "reactory.menu.my-tutors": "Mes Tuteurs",

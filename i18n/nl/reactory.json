@@ -66,6 +66,8 @@
   "reactory.menu.ai-admin-usage": "Verbruiksdashboards",
   "reactory.menu.my-ai-usage": "Mijn AI-verbruik",
   "reactory.menu.my-ai-budget": "Mijn AI-budget",
+  "reactory.menu.reactor-chrome-bridge": "Chrome-browserbrug",
+  "reactory.menu.reactor-chrome-bridge-session": "Chrome-sessie",
   "reactory.menu.my-schedule": "Rooster",
   "reactory.menu.my-courses": "Mijn Cursussen",
   "reactory.menu.my-tutors": "Mijn Docenten",

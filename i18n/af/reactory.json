@@ -51,6 +51,8 @@
   "reactory.menu.reactor-ai-models": "KI-Modelle",
   "reactory.menu.my-ai-usage": "My KI-Gebruik",
   "reactory.menu.my-ai-budget": "My KI-Begroting",
+  "reactory.menu.reactor-chrome-bridge": "Chrome-blaaierbrug",
+  "reactory.menu.reactor-chrome-bridge-session": "Chrome-sessie",
   "reactory.applications.emptyIntro": "Geen inleiding",
   "reactory.applications.more-user": "Leer Meer",
   "reactory.applications.more-admin": "Bestuur",
