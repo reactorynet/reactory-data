@@ -66,6 +66,8 @@
   "reactory.menu.ai-admin-usage": "Nutzungs-Dashboards",
   "reactory.menu.my-ai-usage": "Meine KI-Nutzung",
   "reactory.menu.my-ai-budget": "Mein KI-Budget",
+  "reactory.menu.reactor-chrome-bridge": "Chrome-Browser-Brücke",
+  "reactory.menu.reactor-chrome-bridge-session": "Chrome-Sitzung",
   "reactory.menu.my-schedule": "Stundenplan",
   "reactory.menu.my-courses": "Meine Kurse",
   "reactory.menu.my-tutors": "Meine Tutoren",
