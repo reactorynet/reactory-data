@@ -58,6 +58,7 @@
   "reactory.menu.workflows": "Flux de Travail",
   "reactory.menu.workflows-instances-management": "Instances de Flux",
   "reactory.menu.workflows-editor": "Éditeur de Flux",
+  "reactory.menu.workflows-programmes": "Programmes de Flux",
   "reactory.menu.workflows-operations-dashboard": "Tableau de Bord des Opérations",
   "reactory.menu.workflows-system-dashboard": "Tableau de Bord Système",
   "reactory.menu.workflows-launch-workflow": "Lancer le Flux",
